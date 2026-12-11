@@ -21,14 +21,7 @@ final class GameModel: ObservableObject {
     @Published var toast: String?
 
     init() {
-        UIDevice.current.isBatteryMonitoringEnabled = true
-        let data = try! GameData.bundled()
-        game = Game(data: data, store: UserDefaultsSaveStore(), device: PhoneBattery())
-        // Ekran görüntüsü için: birkaç eylem yapılmış hali göster.
-        if ProcessInfo.processInfo.arguments.contains("-pawletDemo") {
-            for action in [PetAction.feed, .play, .pet, .feed] { game.perform(action) }
-            _ = game.takeEvents()
-        }
+        game = Core.game
     }
 
     func perform(_ action: PetAction) {

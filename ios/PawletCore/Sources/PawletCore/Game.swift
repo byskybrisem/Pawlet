@@ -1,13 +1,13 @@
 import Foundation
 
 /// Ruh hali, Android Mood sırasıyla aynı (game-data.json > moods.states).
-public enum Mood: Int, CaseIterable {
+public enum PetMood: Int, CaseIterable {
     case sleeping = 0, awake, eating, happy, hungry, tired, napping, bored
     public var isAsleep: Bool { self == .sleeping || self == .napping }
 }
 
 public enum PetAction: String, CaseIterable {
-    case feed, play, pet, rest, groom
+    case feed, play, pet, rest, groom, treat, pounce
 }
 
 /// Ada, bildirim ve Dynamic Island için oyun olayları.
@@ -27,10 +27,11 @@ public final class Game {
     private let store: SaveStore
     private let now: () -> Date
 
-    private var happyUntil = Date.distantPast
-    private var eatUntil = Date.distantPast
-    private var napUntil = Date.distantPast
+    public var happyUntil = Date.distantPast
+    public var eatUntil = Date.distantPast
+    public var napUntil = Date.distantPast
     private var lastPet = Date.distantPast
+    private var lastPounce = Date.distantPast
     private var lastSaved = Date.distantPast
     public private(set) var events: [GameEvent] = []
 
@@ -70,6 +71,16 @@ public final class Game {
     public func perform(_ action: PetAction) {
         guard let rule = data.needs.actions[action.rawValue] else { return }
         let t = now()
+        if action == .pounce {
+            if t.timeIntervalSince(lastPounce) < Double(rule.cooldownMs ?? 0) / 1000 { return }
+            lastPounce = t
+            update()
+            state.fun += rule.fun ?? 0
+            state.energy += rule.energy ?? 0
+            clamp()
+            addXp(rule.xp)
+            return
+        }
         if action == .pet {
             update()
             let cooldown = Double(rule.cooldownMs ?? 0) / 1000
@@ -92,7 +103,7 @@ public final class Game {
         clamp()
         addXp(rule.xp)
         if let m = rule.eatAnimMs { eatUntil = t + ms(m) }
-        if let m = rule.happyMs { happyUntil = t + ms(m) }
+        if let m = rule.happyMs { happyUntil = t + ms(m) } else if action == .treat { happyUntil = t + 2.5 }
         if let m = rule.napMs { napUntil = t + ms(m) }
         save()
     }
@@ -113,7 +124,7 @@ public final class Game {
         return s > w ? (h >= s || h < w) : (h >= s && h < w)
     }
 
-    public var mood: Mood {
+    public var mood: PetMood {
         let t = now()
         if t < happyUntil { return .happy }
         if t < eatUntil { return .eating }
@@ -128,7 +139,7 @@ public final class Game {
         return .awake
     }
 
-    public func moodLabel(_ m: Mood) -> String {
+    public func moodLabel(_ m: PetMood) -> String {
         data.moods.states.first { $0.index == m.rawValue }?.label ?? ""
     }
 

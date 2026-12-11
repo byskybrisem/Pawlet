@@ -10,7 +10,7 @@ targets:
   Pawlet:
     type: application
     platform: iOS
-    sources: [Pawlet]
+    sources: [Pawlet, Shared]
     dependencies:
       - package: PawletCore
     scheme: {}
