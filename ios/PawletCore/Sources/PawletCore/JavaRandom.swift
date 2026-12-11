@@ -1,3 +1,5 @@
+import Foundation
+
 /// `java.util.Random` ve `Collections.shuffle` birebir kopyası.
 /// Günlük görevler Android ile aynı çıksın diye (game-data.json > quests.selection).
 public struct JavaRandom {
@@ -7,6 +9,13 @@ public struct JavaRandom {
 
     public init(seed: Int64) {
         self.seed = (UInt64(bitPattern: seed) ^ Self.multiplier) & Self.mask
+    }
+
+    /// Java: new Random(seed). Uygulama çizim kodu için kısa yol.
+    public init(_ seed: Int) { self.init(seed: Int64(truncatingIfNeeded: seed)) }
+
+    public mutating func setSeed(_ seed: Int) {
+        self.seed = (UInt64(bitPattern: Int64(truncatingIfNeeded: seed)) ^ Self.multiplier) & Self.mask
     }
 
     mutating func next(_ bits: Int) -> Int32 {
@@ -36,4 +45,15 @@ public struct JavaRandom {
             i -= 1
         }
     }
+
+    /// Java nextInt(): tüm int aralığı.
+    public mutating func nextInt() -> Int { Int(next(32)) }
+    /// Java nextInt(bound), Int ile.
+    public mutating func nextInt(_ bound: Int) -> Int { Int(nextInt(Int32(truncatingIfNeeded: bound))) }
+    /// Java nextFloat(): [0,1)
+    public mutating func nextFloat() -> CGFloat { CGFloat(Float(next(24)) / Float(1 << 24)) }
+    public mutating func nextDouble() -> Double {
+        Double((Int64(next(26)) << 27) + Int64(next(27))) * 0x1.0p-53
+    }
+    public mutating func nextBoolean() -> Bool { next(1) != 0 }
 }
