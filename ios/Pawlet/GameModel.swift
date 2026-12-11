@@ -26,7 +26,7 @@ final class GameModel: ObservableObject {
         game = Game(data: data, store: UserDefaultsSaveStore(), device: PhoneBattery())
         // Ekran görüntüsü için: birkaç eylem yapılmış hali göster.
         if ProcessInfo.processInfo.arguments.contains("-pawletDemo") {
-            [.feed, .play, .pet, .feed].forEach { game.perform($0) }
+            for action in [PetAction.feed, .play, .pet, .feed] { game.perform(action) }
             _ = game.takeEvents()
         }
     }
