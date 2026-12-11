@@ -11,6 +11,8 @@ on:
 jobs:
   build:
     runs-on: macos-15
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - name: Core tests
@@ -48,3 +50,12 @@ jobs:
         with:
           name: screenshots
           path: ios/shots
+      - name: Save screenshots to the branch
+        if: github.event_name == 'push' && startsWith(github.ref, 'refs/heads/claude/')
+        run: |
+          mkdir -p ios/screenshots
+          cp ios/shots/*.png ios/screenshots/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ios/screenshots
+          git diff --cached --quiet || { git commit -m "iOS: update simulator screenshots [skip ci]" && git push; }
