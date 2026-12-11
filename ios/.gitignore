@@ -1,0 +1,4 @@
+Pawlet.xcodeproj/
+.build/
+.swiftpm/
+DerivedData/

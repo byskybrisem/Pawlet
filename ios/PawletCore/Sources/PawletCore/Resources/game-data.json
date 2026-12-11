@@ -1,0 +1,1269 @@
+{
+  "schemaVersion": 1,
+  "generatedFrom": {
+    "app": "com.pawlet.islandpet",
+    "versionName": "1.1.1",
+    "versionCode": 6,
+    "note": "Android kaynak kodundan otomatik üretildi; değer değişirse yeniden üretilmeli. Renkler #AARRGGBB."
+  },
+  "defaults": {
+    "needs": {
+      "food": 85,
+      "fun": 80,
+      "energy": 90
+    },
+    "coins": 100,
+    "level": 1,
+    "xp": 0,
+    "species": 0,
+    "style": "cartoon",
+    "sleepHour": 23,
+    "wakeHour": 8,
+    "hourlyNap": true,
+    "activeAnimations": [
+      "run",
+      "ball",
+      "hop",
+      "peek",
+      "yawn"
+    ],
+    "room": "house:72,bowl:46,water:58,window:12,clock:53,rug:22,plant:108,shelf:86",
+    "wall": 0,
+    "floor": 0,
+    "wallPattern": 0,
+    "floorPattern": 0,
+    "socialGoalMinutes": 60
+  },
+  "species": [
+    {
+      "index": 0,
+      "id": "cat",
+      "name": "Kedi",
+      "defaultPalette": 0,
+      "defaultEye": 0,
+      "ear": 0,
+      "tail": 0,
+      "muzzle": 0,
+      "lockKey": "sp_0",
+      "locked": false,
+      "description": "Meraklı, sevecen ve oyun oynamayı çok sever."
+    },
+    {
+      "index": 1,
+      "id": "dog",
+      "name": "Köpek",
+      "defaultPalette": 5,
+      "defaultEye": 3,
+      "ear": 2,
+      "tail": 1,
+      "muzzle": 1,
+      "lockKey": "sp_1",
+      "locked": false,
+      "description": "Sadık ve enerjik; top görünce yerinde duramaz."
+    },
+    {
+      "index": 2,
+      "id": "rabbit",
+      "name": "Tavşan",
+      "defaultPalette": 3,
+      "defaultEye": 3,
+      "ear": 3,
+      "tail": 2,
+      "muzzle": 2,
+      "lockKey": "sp_2",
+      "locked": false,
+      "description": "Yumuşacık ve utangaç; havuca bayılır."
+    },
+    {
+      "index": 3,
+      "id": "fox",
+      "name": "Tilki",
+      "defaultPalette": 1,
+      "defaultEye": 1,
+      "ear": 1,
+      "tail": 3,
+      "muzzle": 3,
+      "lockKey": "sp_3",
+      "locked": true,
+      "description": "Kurnaz ve oyuncu; karda dalış yapar."
+    },
+    {
+      "index": 4,
+      "id": "panda",
+      "name": "Panda",
+      "defaultPalette": -1,
+      "defaultEye": 3,
+      "ear": 4,
+      "tail": 4,
+      "muzzle": 0,
+      "lockKey": "sp_4",
+      "locked": true,
+      "description": "Sakin ve tatlı; bambu yerken çok mutlu."
+    },
+    {
+      "index": 5,
+      "id": "penguin",
+      "name": "Penguen",
+      "defaultPalette": -1,
+      "defaultEye": 3,
+      "ear": -1,
+      "tail": -1,
+      "muzzle": 4,
+      "lockKey": "sp_5",
+      "locked": true,
+      "description": "Paytak paytak yürür, buzda kaymayı sever."
+    },
+    {
+      "index": 6,
+      "id": "custom",
+      "name": "Benim hayvanım",
+      "defaultPalette": 4,
+      "defaultEye": 1,
+      "ear": null,
+      "tail": null,
+      "muzzle": null,
+      "lockKey": "sp_6",
+      "locked": false,
+      "description": "Kendi çizdiğin, sana özel dostun."
+    }
+  ],
+  "customization": {
+    "palettes": [
+      {
+        "index": 0,
+        "fur": "#FF8A8D96",
+        "furDark": "#FF6C6F78",
+        "belly": "#FFC9CBD0"
+      },
+      {
+        "index": 1,
+        "fur": "#FFD9965E",
+        "furDark": "#FFB0703F",
+        "belly": "#FFF3E1C8"
+      },
+      {
+        "index": 2,
+        "fur": "#FF3A3A41",
+        "furDark": "#FF26262C",
+        "belly": "#FF6A6A73"
+      },
+      {
+        "index": 3,
+        "fur": "#FFEDEBE6",
+        "furDark": "#FFCFCCC6",
+        "belly": "#FFFFFFFF"
+      },
+      {
+        "index": 4,
+        "fur": "#FFE3C9A0",
+        "furDark": "#FFC4A77C",
+        "belly": "#FFF7EBD7"
+      },
+      {
+        "index": 5,
+        "fur": "#FF8C6448",
+        "furDark": "#FF6A4A35",
+        "belly": "#FFC9AA8C"
+      },
+      {
+        "index": 6,
+        "fur": "#FF7B879A",
+        "furDark": "#FF5F6A7C",
+        "belly": "#FFB4BCC9"
+      }
+    ],
+    "eyes": [
+      "#FF6FB0E0",
+      "#FF8DBA6A",
+      "#FFE0BC55",
+      "#FF9A7552"
+    ],
+    "patterns": [
+      "Düz",
+      "Tekir",
+      "Benekli",
+      "Çoraplı"
+    ],
+    "ears": [
+      "Katlanmış",
+      "Sivri",
+      "Sarkık",
+      "Uzun",
+      "Yuvarlak"
+    ],
+    "tails": [
+      "İnce",
+      "Kısa",
+      "Ponpon",
+      "Gür"
+    ],
+    "muzzles": [
+      "Kedi",
+      "Köpek",
+      "Tavşan",
+      "Tilki"
+    ],
+    "accessories": [
+      {
+        "index": 0,
+        "name": "Yok",
+        "lockKey": "acc_0",
+        "locked": false
+      },
+      {
+        "index": 1,
+        "name": "Fiyonk",
+        "lockKey": "acc_1",
+        "locked": false
+      },
+      {
+        "index": 2,
+        "name": "Tasma",
+        "lockKey": "acc_2",
+        "locked": true
+      },
+      {
+        "index": 3,
+        "name": "Bere",
+        "lockKey": "acc_3",
+        "locked": true
+      },
+      {
+        "index": 4,
+        "name": "Gözlük",
+        "lockKey": "acc_4",
+        "locked": true
+      }
+    ],
+    "pixelEditor": {
+      "canvas": [
+        24,
+        22
+      ],
+      "note": "Kullanıcı çizimi (species 6, piksel tarzı) prefs 'custom' metni olarak saklanır; bkz. Pix.java / EditorActivity.java"
+    }
+  },
+  "needs": {
+    "range": [
+      0,
+      100
+    ],
+    "decayPerHour": {
+      "food": -5.5,
+      "fun": -6.5,
+      "energy": -4.0
+    },
+    "sleepEnergyPerHour": 16,
+    "chargingFoodPerHour": 18,
+    "maxCatchUpHours": 72,
+    "actions": {
+      "feed": {
+        "food": 30,
+        "fun": 3,
+        "xp": 5,
+        "quest": "feed",
+        "eatAnimMs": 6000
+      },
+      "play": {
+        "fun": 22,
+        "energy": -4,
+        "xp": 5,
+        "quest": "play",
+        "happyMs": 3500
+      },
+      "pet": {
+        "fun": 4,
+        "xp": 1,
+        "cooldownMs": 1500,
+        "quest": "pet",
+        "happyMs": 2500
+      },
+      "rest": {
+        "energy": 20,
+        "xp": 2,
+        "napMs": 45000
+      },
+      "groom": {
+        "fun": 8,
+        "xp": 3,
+        "happyMs": 3000
+      },
+      "treat": {
+        "food": 8,
+        "fun": 5,
+        "xp": 3,
+        "note": "Android'de şu an hiçbir butona bağlı değil"
+      },
+      "pounce": {
+        "fun": 3,
+        "energy": -1,
+        "xp": 1,
+        "cooldownMs": 1500,
+        "note": "Odada pençe atma; şu an kullanılmıyor"
+      }
+    }
+  },
+  "levels": {
+    "xpToNext": "40 + 20 * level",
+    "levelUpCoins": 50,
+    "questClaimXp": 10,
+    "gameXp": 8
+  },
+  "moods": {
+    "states": [
+      {
+        "index": 0,
+        "id": "sleeping",
+        "label": "Uyuyor",
+        "color": "#FFA8B8D0"
+      },
+      {
+        "index": 1,
+        "id": "awake",
+        "label": "Uyanık",
+        "color": "#FFC9CDD4"
+      },
+      {
+        "index": 2,
+        "id": "eating",
+        "label": "Yemek yiyor",
+        "color": "#FFA9C4A0"
+      },
+      {
+        "index": 3,
+        "id": "happy",
+        "label": "Mutlu!",
+        "color": "#FFD9C08A"
+      },
+      {
+        "index": 4,
+        "id": "hungry",
+        "label": "Acıktı",
+        "color": "#FFD9A08A"
+      },
+      {
+        "index": 5,
+        "id": "tired",
+        "label": "Yorgun",
+        "color": "#FFA0A3AA"
+      },
+      {
+        "index": 6,
+        "id": "napping",
+        "label": "Şekerleme",
+        "color": "#FFA8B8D0"
+      },
+      {
+        "index": 7,
+        "id": "bored",
+        "label": "Sıkıldı",
+        "color": "#FFB9A3D0"
+      }
+    ],
+    "priority": [
+      "charging -> eating",
+      "napUntil > now -> napping",
+      "battery <= 15 OR food < 15 -> hungry",
+      "sleep hours -> sleeping",
+      "battery < 30 OR energy < 15 -> tired",
+      "fun < 15 -> bored",
+      "hourlyNap AND minute >= 30 -> napping",
+      "else -> awake"
+    ],
+    "overlays": {
+      "happy": "sev/oyna/mutluluk sonrası happyUntil süresince",
+      "eating": "besleme sonrası eatUntil süresince"
+    },
+    "cacheMs": 1000
+  },
+  "economy": {
+    "startCoins": 100,
+    "unlockPrice": {
+      "species": 600,
+      "animation": 250,
+      "item": 350,
+      "accessory": 350
+    },
+    "gameReward": "min(150, floor(score / 10))",
+    "dailyAllQuestsBonus": 60,
+    "premium": {
+      "productId": "pawlet_premium",
+      "type": "one-time",
+      "unlocks": "tüm kilitli içerik + reklamsız"
+    },
+    "lockedKeys": [
+      "acc_2",
+      "acc_3",
+      "acc_4",
+      "it_aqua",
+      "it_art",
+      "it_books",
+      "it_fire",
+      "it_lamp",
+      "it_tree",
+      "it_tv",
+      "sp_3",
+      "sp_4",
+      "sp_5"
+    ]
+  },
+  "quests": {
+    "pool": [
+      {
+        "index": 0,
+        "id": "feed",
+        "title": "Hayvanını 3 kez besle",
+        "target": 3,
+        "reward": 30
+      },
+      {
+        "index": 1,
+        "id": "play",
+        "title": "2 kez oyun oyna",
+        "target": 2,
+        "reward": 30
+      },
+      {
+        "index": 2,
+        "id": "pet",
+        "title": "5 kez sev",
+        "target": 5,
+        "reward": 20
+      },
+      {
+        "index": 3,
+        "id": "game",
+        "title": "Bir mini oyun oyna",
+        "target": 1,
+        "reward": 40
+      },
+      {
+        "index": 4,
+        "id": "score",
+        "title": "Mini oyunda 300 puan yap",
+        "target": 300,
+        "reward": 60
+      },
+      {
+        "index": 5,
+        "id": "anim",
+        "title": "Bir animasyonu önizle",
+        "target": 1,
+        "reward": 20
+      },
+      {
+        "index": 6,
+        "id": "treat",
+        "title": "Odada 3 kez mama kabına dokun",
+        "target": 3,
+        "reward": 25
+      }
+    ],
+    "perDay": 3,
+    "scoreQuestUsesMax": true,
+    "selection": {
+      "description": "seed = Int(yyyyMMdd yerel tarih); list=[0..6]; Collections.shuffle(list, new java.util.Random(seed)); ilk 3 eleman bugünün görevleri.",
+      "javaRandom": {
+        "init": "s = (seed XOR 0x5DEECE66D) & (2^48-1)",
+        "next(bits)": "s = (s * 0x5DEECE66D + 0xB) & (2^48-1); return Int32(s >> (48-bits))",
+        "nextInt(bound)": "bound 2'nin kuvvetiyse (bound * next(31)) >> 31; değilse: repeat { b = next(31); v = b % bound } while (b - v + (bound-1) taşarsa / >= 2^31); return v"
+      },
+      "shuffle": "for i in stride(from: n, to: 1, by: -1) { swap(list[i-1], list[nextInt(i)]) }",
+      "testVectors": [
+        {
+          "date": "20261209",
+          "seed": 20261209,
+          "order": [
+            0,
+            6,
+            2,
+            1,
+            4,
+            5,
+            3
+          ],
+          "today": [
+            0,
+            6,
+            2
+          ],
+          "firstNextIntCalls": [
+            3,
+            5,
+            4
+          ]
+        },
+        {
+          "date": "20261210",
+          "seed": 20261210,
+          "order": [
+            4,
+            3,
+            6,
+            0,
+            1,
+            2,
+            5
+          ],
+          "today": [
+            4,
+            3,
+            6
+          ],
+          "firstNextIntCalls": [
+            5,
+            2,
+            1
+          ]
+        },
+        {
+          "date": "20261211",
+          "seed": 20261211,
+          "order": [
+            1,
+            6,
+            2,
+            5,
+            0,
+            3,
+            4
+          ],
+          "today": [
+            1,
+            6,
+            2
+          ],
+          "firstNextIntCalls": [
+            4,
+            3,
+            0
+          ]
+        },
+        {
+          "date": "20261231",
+          "seed": 20261231,
+          "order": [
+            5,
+            6,
+            3,
+            4,
+            1,
+            0,
+            2
+          ],
+          "today": [
+            5,
+            6,
+            3
+          ],
+          "firstNextIntCalls": [
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "date": "20270101",
+          "seed": 20270101,
+          "order": [
+            6,
+            5,
+            4,
+            3,
+            0,
+            2,
+            1
+          ],
+          "today": [
+            6,
+            5,
+            4
+          ],
+          "firstNextIntCalls": [
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "date": "20270214",
+          "seed": 20270214,
+          "order": [
+            6,
+            0,
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "today": [
+            6,
+            0,
+            1
+          ],
+          "firstNextIntCalls": [
+            4,
+            5,
+            2
+          ]
+        },
+        {
+          "date": "20270601",
+          "seed": 20270601,
+          "order": [
+            3,
+            5,
+            2,
+            6,
+            4,
+            1,
+            0
+          ],
+          "today": [
+            3,
+            5,
+            2
+          ],
+          "firstNextIntCalls": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "date": "20271231",
+          "seed": 20271231,
+          "order": [
+            1,
+            3,
+            4,
+            2,
+            0,
+            5,
+            6
+          ],
+          "today": [
+            1,
+            3,
+            4
+          ],
+          "firstNextIntCalls": [
+            6,
+            5,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "animations": {
+    "maxActive": 5,
+    "freeCount": 5,
+    "items": [
+      {
+        "index": 0,
+        "id": "run",
+        "name": "Koşu",
+        "icon": "🏃",
+        "species": null,
+        "durationSec": 4.6,
+        "free": true,
+        "lockKey": "an_run"
+      },
+      {
+        "index": 1,
+        "id": "ball",
+        "name": "Yumak",
+        "icon": "🧶",
+        "species": null,
+        "durationSec": 5,
+        "free": true,
+        "lockKey": "an_ball"
+      },
+      {
+        "index": 2,
+        "id": "hop",
+        "name": "Zıplama",
+        "icon": "⬆",
+        "species": null,
+        "durationSec": 1.8,
+        "free": true,
+        "lockKey": "an_hop"
+      },
+      {
+        "index": 3,
+        "id": "peek",
+        "name": "Gözetleme",
+        "icon": "👀",
+        "species": null,
+        "durationSec": 4.2,
+        "free": true,
+        "lockKey": "an_peek"
+      },
+      {
+        "index": 4,
+        "id": "yawn",
+        "name": "Esneme",
+        "icon": "🥱",
+        "species": null,
+        "durationSec": 2.4,
+        "free": true,
+        "lockKey": "an_yawn"
+      },
+      {
+        "index": 5,
+        "id": "fly",
+        "name": "Kelebek kovalama",
+        "icon": "🦋",
+        "species": null,
+        "durationSec": 5.5,
+        "free": false,
+        "lockKey": "an_fly"
+      },
+      {
+        "index": 6,
+        "id": "flip",
+        "name": "Takla",
+        "icon": "🤸",
+        "species": null,
+        "durationSec": 2.2,
+        "free": false,
+        "lockKey": "an_flip"
+      },
+      {
+        "index": 7,
+        "id": "dance",
+        "name": "Dans",
+        "icon": "💃",
+        "species": null,
+        "durationSec": 4.2,
+        "free": false,
+        "lockKey": "an_dance"
+      },
+      {
+        "index": 8,
+        "id": "peekb",
+        "name": "Aşağıdan bakış",
+        "icon": "🙈",
+        "species": null,
+        "durationSec": 3.6,
+        "free": false,
+        "lockKey": "an_peekb"
+      },
+      {
+        "index": 9,
+        "id": "look",
+        "name": "Etrafa bakınma",
+        "icon": "🔍",
+        "species": null,
+        "durationSec": 3,
+        "free": false,
+        "lockKey": "an_look"
+      },
+      {
+        "index": 10,
+        "id": "stroll",
+        "name": "Gezinti",
+        "icon": "🚶",
+        "species": null,
+        "durationSec": 6,
+        "free": false,
+        "lockKey": "an_stroll"
+      },
+      {
+        "index": 11,
+        "id": "tail",
+        "name": "Kuyruk kovalama",
+        "icon": "🌀",
+        "species": null,
+        "durationSec": 3.2,
+        "free": false,
+        "lockKey": "an_tail"
+      },
+      {
+        "index": 12,
+        "id": "nod",
+        "name": "Uyuklama",
+        "icon": "😴",
+        "species": null,
+        "durationSec": 3.5,
+        "free": false,
+        "lockKey": "an_nod"
+      },
+      {
+        "index": 13,
+        "id": "wave",
+        "name": "Selam",
+        "icon": "👋",
+        "species": null,
+        "durationSec": 2.6,
+        "free": false,
+        "lockKey": "an_wave"
+      },
+      {
+        "index": 14,
+        "id": "sneeze",
+        "name": "Hapşırma",
+        "icon": "🤧",
+        "species": null,
+        "durationSec": 2.6,
+        "free": false,
+        "lockKey": "an_sneeze"
+      },
+      {
+        "index": 15,
+        "id": "hearts",
+        "name": "Kalp yağmuru",
+        "icon": "💕",
+        "species": null,
+        "durationSec": 3.5,
+        "free": false,
+        "lockKey": "an_hearts"
+      },
+      {
+        "index": 16,
+        "id": "zoom",
+        "name": "Çılgın koşu",
+        "icon": "⚡",
+        "species": null,
+        "durationSec": 4.5,
+        "free": false,
+        "lockKey": "an_zoom"
+      },
+      {
+        "index": 17,
+        "id": "sing",
+        "name": "Şarkı",
+        "icon": "🎵",
+        "species": null,
+        "durationSec": 4,
+        "free": false,
+        "lockKey": "an_sing"
+      },
+      {
+        "index": 18,
+        "id": "stars",
+        "name": "Yıldız yakalama",
+        "icon": "⭐",
+        "species": null,
+        "durationSec": 4.5,
+        "free": false,
+        "lockKey": "an_stars"
+      },
+      {
+        "index": 19,
+        "id": "fish",
+        "name": "Balık avı",
+        "icon": "🐟",
+        "species": "cat",
+        "durationSec": 4.5,
+        "free": false,
+        "lockKey": "an_fish"
+      },
+      {
+        "index": 20,
+        "id": "bone",
+        "name": "Kemik",
+        "icon": "🦴",
+        "species": "dog",
+        "durationSec": 4.5,
+        "free": false,
+        "lockKey": "an_bone"
+      },
+      {
+        "index": 21,
+        "id": "pant",
+        "name": "Dil çıkarma",
+        "icon": "👅",
+        "species": "dog",
+        "durationSec": 3,
+        "free": false,
+        "lockKey": "an_pant"
+      },
+      {
+        "index": 22,
+        "id": "carrot",
+        "name": "Havuç",
+        "icon": "🥕",
+        "species": "rabbit",
+        "durationSec": 4,
+        "free": false,
+        "lockKey": "an_carrot"
+      },
+      {
+        "index": 23,
+        "id": "superhop",
+        "name": "Süper zıplama",
+        "icon": "🚀",
+        "species": "rabbit",
+        "durationSec": 2.2,
+        "free": false,
+        "lockKey": "an_superhop"
+      },
+      {
+        "index": 24,
+        "id": "dive",
+        "name": "Kar dalışı",
+        "icon": "❄",
+        "species": "fox",
+        "durationSec": 3.2,
+        "free": false,
+        "lockKey": "an_dive"
+      },
+      {
+        "index": 25,
+        "id": "bamboo",
+        "name": "Bambu",
+        "icon": "🎋",
+        "species": "panda",
+        "durationSec": 4,
+        "free": false,
+        "lockKey": "an_bamboo"
+      },
+      {
+        "index": 26,
+        "id": "roll",
+        "name": "Yuvarlanma",
+        "icon": "🐼",
+        "species": "panda",
+        "durationSec": 1.6,
+        "free": false,
+        "lockKey": "an_roll"
+      },
+      {
+        "index": 27,
+        "id": "waddle",
+        "name": "Paytak yürüyüş",
+        "icon": "🐧",
+        "species": "penguin",
+        "durationSec": 5,
+        "free": false,
+        "lockKey": "an_waddle"
+      },
+      {
+        "index": 28,
+        "id": "slide",
+        "name": "Göbek kayması",
+        "icon": "🛷",
+        "species": "penguin",
+        "durationSec": 3.6,
+        "free": false,
+        "lockKey": "an_slide"
+      }
+    ],
+    "slotSeconds": {
+      "calm": 16,
+      "normal": 9,
+      "lively": 6
+    },
+    "tiredOrHungrySlotMultiplier": 2,
+    "calmOnlyWhenTiredOrHungry": [
+      "yawn",
+      "nod",
+      "look",
+      "stroll",
+      "peek"
+    ]
+  },
+  "room": {
+    "units": [
+      120,
+      60
+    ],
+    "wallHeight": 40,
+    "items": [
+      {
+        "id": "house",
+        "name": "Kedi evi",
+        "width": 24,
+        "kind": "floor",
+        "lockKey": "it_house",
+        "locked": false,
+        "required": true
+      },
+      {
+        "id": "bowl",
+        "name": "Mama kabı",
+        "width": 10,
+        "kind": "floor",
+        "lockKey": "it_bowl",
+        "locked": false,
+        "required": true
+      },
+      {
+        "id": "window",
+        "name": "Pencere",
+        "width": 24,
+        "kind": "wall",
+        "lockKey": "it_window",
+        "locked": false,
+        "required": false
+      },
+      {
+        "id": "clock",
+        "name": "Saat",
+        "width": 8,
+        "kind": "wall",
+        "lockKey": "it_clock",
+        "locked": false,
+        "required": false
+      },
+      {
+        "id": "shelf",
+        "name": "Raf",
+        "width": 20,
+        "kind": "wall",
+        "lockKey": "it_shelf",
+        "locked": false,
+        "required": false
+      },
+      {
+        "id": "art",
+        "name": "Tablo",
+        "width": 14,
+        "kind": "wall",
+        "lockKey": "it_art",
+        "locked": true,
+        "required": false
+      },
+      {
+        "id": "tv",
+        "name": "Televizyon",
+        "width": 20,
+        "kind": "floor",
+        "lockKey": "it_tv",
+        "locked": true,
+        "required": false
+      },
+      {
+        "id": "rug",
+        "name": "Halı",
+        "width": 42,
+        "kind": "rug",
+        "lockKey": "it_rug",
+        "locked": false,
+        "required": false
+      },
+      {
+        "id": "plant",
+        "name": "Saksı",
+        "width": 8,
+        "kind": "floor",
+        "lockKey": "it_plant",
+        "locked": false,
+        "required": false
+      },
+      {
+        "id": "cushion",
+        "name": "Minder",
+        "width": 14,
+        "kind": "floor",
+        "lockKey": "it_cushion",
+        "locked": false,
+        "required": false
+      },
+      {
+        "id": "lamp",
+        "name": "Lambader",
+        "width": 8,
+        "kind": "floor",
+        "lockKey": "it_lamp",
+        "locked": true,
+        "required": false
+      },
+      {
+        "id": "tree",
+        "name": "Tırmalama ağacı",
+        "width": 16,
+        "kind": "floor",
+        "lockKey": "it_tree",
+        "locked": true,
+        "required": false
+      },
+      {
+        "id": "aqua",
+        "name": "Akvaryum",
+        "width": 18,
+        "kind": "floor",
+        "lockKey": "it_aqua",
+        "locked": true,
+        "required": false
+      },
+      {
+        "id": "water",
+        "name": "Su kabı",
+        "width": 7,
+        "kind": "floor",
+        "lockKey": "it_water",
+        "locked": false,
+        "required": false
+      },
+      {
+        "id": "fire",
+        "name": "Şömine",
+        "width": 22,
+        "kind": "floor",
+        "lockKey": "it_fire",
+        "locked": true,
+        "required": false
+      },
+      {
+        "id": "books",
+        "name": "Kitaplık",
+        "width": 14,
+        "kind": "floor",
+        "lockKey": "it_books",
+        "locked": true,
+        "required": false
+      }
+    ],
+    "walls": [
+      {
+        "name": "Krem",
+        "color": "#FFE9DCC6"
+      },
+      {
+        "name": "Adaçayı",
+        "color": "#FFB9C9B0"
+      },
+      {
+        "name": "Gök",
+        "color": "#FF9FB6CC"
+      },
+      {
+        "name": "Kiremit",
+        "color": "#FFD4A58E"
+      },
+      {
+        "name": "Lila",
+        "color": "#FFC2B3D6"
+      },
+      {
+        "name": "Gece",
+        "color": "#FF3A3F55"
+      }
+    ],
+    "floors": [
+      {
+        "name": "Meşe",
+        "color": "#FFB07A4E"
+      },
+      {
+        "name": "Açık ahşap",
+        "color": "#FFD8B184"
+      },
+      {
+        "name": "Taş",
+        "color": "#FFA9ADB3"
+      },
+      {
+        "name": "Yeşil",
+        "color": "#FF7E9A7A"
+      },
+      {
+        "name": "Pembe",
+        "color": "#FFC98E8E"
+      }
+    ],
+    "wallPatterns": [
+      "Düz",
+      "Çizgili",
+      "Puantiye",
+      "Tuğla",
+      "Lambri"
+    ],
+    "floorPatterns": [
+      "Parke",
+      "Dama",
+      "Halıfleks"
+    ]
+  },
+  "miniGames": [
+    {
+      "index": 0,
+      "id": "catch",
+      "name": "Top Yakalama",
+      "description": "Düşen altın ve yıldızları yakala, dikenli toplardan kaç"
+    },
+    {
+      "index": 1,
+      "id": "balloon",
+      "name": "Balon Patlatma",
+      "description": "Balonları patlat, altın balon 3 kat puan"
+    },
+    {
+      "index": 2,
+      "id": "memory",
+      "name": "Bellek Oyunu",
+      "description": "Aynı kartları eşleştir, az hamle çok puan"
+    },
+    {
+      "index": 3,
+      "id": "jump",
+      "name": "Zıplama",
+      "description": "Dokun ve engellerin üstünden zıpla"
+    }
+  ],
+  "island": {
+    "categories": [
+      {
+        "id": "charge",
+        "name": "Şarj"
+      },
+      {
+        "id": "battery",
+        "name": "Düşük pil"
+      },
+      {
+        "id": "hunger",
+        "name": "Açlık ve ihtiyaçlar"
+      },
+      {
+        "id": "happy",
+        "name": "Mutluluk"
+      },
+      {
+        "id": "goal",
+        "name": "Günlük hedefler"
+      },
+      {
+        "id": "reward",
+        "name": "Oyun ödülleri"
+      },
+      {
+        "id": "remind",
+        "name": "Hatırlatmalar"
+      },
+      {
+        "id": "level",
+        "name": "Seviye atlama"
+      },
+      {
+        "id": "social",
+        "name": "Sosyal medya süresi"
+      }
+    ],
+    "cooldownMs": {
+      "charge": 15000,
+      "battery": 1800000,
+      "hunger": 7200000,
+      "happy": 14400000,
+      "social": 900000,
+      "goal": 0,
+      "reward": 0,
+      "level": 0
+    },
+    "thresholds": {
+      "lowBatteryPercent": 15,
+      "hungerFood": 25,
+      "boredFun": 20,
+      "happyAll": {
+        "food": 85,
+        "fun": 85,
+        "energy": 60
+      },
+      "socialLimitWarnRatio": 0.8
+    }
+  }
+}
