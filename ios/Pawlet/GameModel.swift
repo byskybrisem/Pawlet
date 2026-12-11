@@ -24,6 +24,11 @@ final class GameModel: ObservableObject {
         UIDevice.current.isBatteryMonitoringEnabled = true
         let data = try! GameData.bundled()
         game = Game(data: data, store: UserDefaultsSaveStore(), device: PhoneBattery())
+        // Ekran görüntüsü için: birkaç eylem yapılmış hali göster.
+        if ProcessInfo.processInfo.arguments.contains("-pawletDemo") {
+            [.feed, .play, .pet, .feed].forEach { game.perform($0) }
+            _ = game.takeEvents()
+        }
     }
 
     func perform(_ action: PetAction) {

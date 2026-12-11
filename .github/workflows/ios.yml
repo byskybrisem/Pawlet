@@ -21,10 +21,30 @@ jobs:
         run: |
           brew install xcodegen
           xcodegen generate
-      - name: Build app for simulator
+      - name: Build, run and screenshot on simulator
         working-directory: ios
         run: |
           set -o pipefail
+          UDID=$(xcrun simctl list devices available -j | python3 -c "
+          import json,sys
+          d=[x for k,v in json.load(sys.stdin)['devices'].items() if 'iOS' in k for x in v if x['name'].startswith('iPhone')]
+          pro=[x for x in d if x['name'].startswith('iPhone 16 Pro')]
+          print((pro or d)[0]['udid'])")
+          xcrun simctl boot "$UDID"
           xcodebuild build -project Pawlet.xcodeproj -scheme Pawlet \
-            -destination 'generic/platform=iOS Simulator' \
-            CODE_SIGNING_ALLOWED=NO | tail -n 60
+            -destination "id=$UDID" -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO | tail -n 40
+          xcrun simctl status_bar "$UDID" override --time 9:41 --batteryLevel 100 || true
+          xcrun simctl install "$UDID" build/Build/Products/Debug-iphonesimulator/Pawlet.app
+          mkdir -p shots
+          xcrun simctl launch "$UDID" com.pawlet.islandpet
+          sleep 8
+          xcrun simctl io "$UDID" screenshot shots/1-ilk-acilis.png
+          xcrun simctl terminate "$UDID" com.pawlet.islandpet
+          xcrun simctl launch "$UDID" com.pawlet.islandpet -pawletDemo
+          sleep 8
+          xcrun simctl io "$UDID" screenshot shots/2-besle-oyna-sev.png
+      - uses: actions/upload-artifact@v4
+        with:
+          name: screenshots
+          path: ios/shots
